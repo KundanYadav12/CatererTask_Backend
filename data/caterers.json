@@ -1,0 +1,42 @@
+[
+  {
+    "id": "1",
+    "name": "Gourmet Garden",
+    "location": "Mumbai",
+    "pricePerPlate": 500,
+    "cuisines": ["Indian", "Chinese"],
+    "rating": 4.5
+  },
+  {
+    "id": "2",
+    "name": "Elite Eats",
+    "location": "Pune",
+    "pricePerPlate": 800,
+    "cuisines": ["Continental", "Italian"],
+    "rating": 4.8
+  },
+  {
+    "id": "3",
+    "name": "Desi Delight",
+    "location": "Mumbai",
+    "pricePerPlate": 350,
+    "cuisines": ["North Indian", "Street Food"],
+    "rating": 4.2
+  },
+  {
+    "id": "4",
+    "name": "Royal Feast",
+    "location": "Delhi",
+    "pricePerPlate": 1200,
+    "cuisines": ["Mughlai", "Desserts"],
+    "rating": 4.9
+  },
+  {
+    "id": "5",
+    "name": "Spice Route",
+    "location": "Bangalore",
+    "pricePerPlate": 600,
+    "cuisines": ["South Indian", "Thai"],
+    "rating": 4.4
+  }
+]
